@@ -10,6 +10,7 @@ Antes de iniciar, certifique-se de ter instalado em sua máquina:
 
 - [Node.js](https://nodejs.org/) **22.18 ou superior**
 - [MySQL](https://www.mysql.com/) ou MariaDB em execução
+- [Postman](https://www.postman.com/)
 
 ---
 
